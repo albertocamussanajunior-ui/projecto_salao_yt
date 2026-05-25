@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop | Mercy Beauty</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1b1c1b",
+                        "on-tertiary-fixed": "#1f1b14",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#403a33",
+                        "surface-container-high": "#eae8e6",
+                        "outline-variant": "#d4c2c2",
+                        "tertiary-container": "#aca49a",
+                        "surface-variant": "#e4e2e0",
+                        "on-primary-fixed": "#2e1415",
+                        "surface-dim": "#dbdad8",
+                        "surface-container-highest": "#e4e2e0",
+                        "tertiary": "#645d55",
+                        "on-primary-container": "#523333",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#785a1a",
+                        "inverse-on-surface": "#f2f0ee",
+                        "primary-fixed": "#ffdad9",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#efedec",
+                        "on-surface": "#1b1c1b",
+                        "surface": "#fbf9f7",
+                        "surface-tint": "#795556",
+                        "secondary-container": "#fed488",
+                        "inverse-surface": "#30302f",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "primary-container": "#c69b9b",
+                        "secondary": "#775a19",
+                        "primary-fixed-dim": "#e9bbbb",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#5f3e3f",
+                        "on-tertiary-fixed-variant": "#4c463e",
+                        "tertiary-fixed-dim": "#cec5bb",
+                        "tertiary-fixed": "#ebe1d6",
+                        "background": "#fbf9f7",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#e9bbbb",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f5f3f1",
+                        "on-secondary-fixed": "#261900",
+                        "primary": "#795556",
+                        "surface-bright": "#fbf9f7",
+                        "outline": "#827473",
+                        "on-surface-variant": "#504444",
+                        "secondary-fixed": "#ffdea5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["DM Sans"],
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "label-md": ["DM Sans"],
+                        "headline-md": ["Bodoni Moda"],
+                        "display-lg": ["Bodoni Moda"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "body-md": ["DM Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(251, 249, 247, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d4c2c2;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm shadow-primary/5">
+<div class="flex items-center gap-8">
+<a class="font-headline-md text-headline-md text-on-surface tracking-tight" href="index.html">Mercy Beauty</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-md text-label-md" href="loja.html">Shop</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-md text-label-md" href="index.html#servicos">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-md text-label-md" href="#">About</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 text-on-surface hover:text-primary transition-colors" data-icon="shopping_bag" onclick="location.href='checkout.html'">shopping_bag</button>
+<button class="material-symbols-outlined p-2 text-on-surface hover:text-primary transition-colors" data-icon="person" onclick="location.href='perfil.html'">person</button>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md hover:opacity-80 transition-opacity active:scale-95 duration-200" onclick="location.href='agendamento.html'">Book Now</button>
+</div>
+</header>
+<main class="pt-24 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Page Header -->
+<section class="mb-16 text-center md:text-left">
+<h1 class="font-display-lg text-display-lg mb-4 text-on-surface">The Boutique</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl opacity-80">Curated luxury essentials for your beauty ritual. From premium hair extensions to artisanal skincare and exclusive apparel.</p>
+</section>
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-64 space-y-10">
+<!-- Search -->
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-transparent border-b border-outline-variant focus:border-primary outline-none transition-colors font-label-md text-label-md" placeholder="Search Boutique..." type="text"/>
+</div>
+<!-- Category Filter -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-widest mb-6 text-on-surface-variant">Categories</h3>
+<ul class="space-y-4">
+<li>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Luxury Hair</span>
+</label>
+</li>
+<li>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Premium Clothing</span>
+</label>
+</li>
+<li>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Salon Products</span>
+</label>
+</li>
+<li>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">Accessories</span>
+</label>
+</li>
+</ul>
+</div>
+<!-- Price Range -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-widest mb-6 text-on-surface-variant">Price Range</h3>
+<input class="w-full h-1 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary" max="1000" min="0" type="range"/>
+<div class="flex justify-between mt-4 font-label-md text-label-md text-on-surface-variant">
+<span>$0</span>
+<span>$1,000+</span>
+</div>
+</div>
+<!-- Availability -->
+<div>
+<h3 class="font-label-md text-label-md uppercase tracking-widest mb-6 text-on-surface-variant">Availability</h3>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-outline-variant hover:border-primary hover:text-primary transition-all font-label-md text-label-md">In Stock</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant hover:border-primary hover:text-primary transition-all font-label-md text-label-md">New Arrivals</button>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-1">
+<!-- Sorting & Count -->
+<div class="flex justify-between items-center mb-8 pb-4 border-b border-outline-variant/30">
+<span class="font-label-md text-label-md text-on-surface-variant">Showing 12 products</span>
+<div class="flex items-center gap-2 cursor-pointer">
+<span class="font-label-md text-label-md text-on-surface">Sort By: Featured</span>
+<span class="material-symbols-outlined text-outline" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-gutter gap-y-12">
+<!-- Product Card 1: Hair -->
+<div class="group cursor-pointer" onclick="location.href='produto.html'">
+<div class="aspect-[4/5] mb-6 overflow-hidden relative rounded-lg bg-surface-container-low shadow-[0_15px_40px_rgba(121,85,86,0.05)] transition-transform duration-500 hover:-translate-y-2">
+<img alt="Silk Weft Extensions" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of ultra-premium, silky smooth honey blonde hair extensions being held by a model with elegant, soft lighting. The background is a clean, minimalist salon setting with soft tones of beige and warm brown. The aesthetic is luxurious, editorial, and focused on high-end beauty and texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBics7XJSC_3i1LOZtJvfU6cdGDy9jnIQR2JqUij7CEXADDQsKrfP_-b8i6jHb-veE48V6iiP8SbRyVMhu9NtXnISm-Zy2LZqRNxExSvc0veOn43ACdSHeFiRBFvPNk29N7qXd6pc6ZklwELI29JSIR2Bj66JpbGFoby4RKvYSP3hKqcR9FH8DaeMaS9LCdkXxCoRZZwwa9oPwX3cXeN17bvNr4r9TRQbUqISgt473mqV9TNgInyjMrRn1VdK1tTQ9CTpX6p3Hk2KU"/>
+<button class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md text-on-surface py-3 rounded-md opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+                                Add to Bag
+                            </button>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-[20px] text-on-surface group-hover:text-primary transition-colors">Silk Weft Extensions</h3>
+<span class="font-label-md text-label-md text-primary">$349.00</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant opacity-60">(42)</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[11px]">Luxury Hair</p>
+</div>
+</div>
+<!-- Product Card 2: Clothing -->
+<div class="group cursor-pointer" onclick="location.href='produto.html'">
+<div class="aspect-[4/5] mb-6 overflow-hidden relative rounded-lg bg-surface-container-low shadow-[0_15px_40px_rgba(121,85,86,0.05)] transition-transform duration-500 hover:-translate-y-2">
+<img alt="Signature Silk Blazer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A fashion editorial shot of a woman wearing a sophiéticated, tailored cream-colored silk blazer. She is standing in a brightly lit, high-end boutique with marble textures and gold accents. The atmosphere is quiet luxury and feminine sophiétication, with a palette of whites, creams, and soft golds." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF0KOd-dP6Uq277Ig2KGTAsw4cZp2LWXtI1a3nOmy9w20c9keB3yL8nJm_oO08UaMBKtAXTOag4eJRlFARo-JcXxkfQCWGZaii82iiRUw0WfOXs0pefVIWRDc3L8bmhfYVYEDw4_h30FjQ5oHFADSsxu9mrKImk_fqRy7hAi74NYvuaA6G1Ngwb55ZJ-Nen6xcSbfpCSWfHq9dBD9TU4T28D10AgBdyd61iwQOTq0FlcyZZ0OSKsbL_HM4uDP1KkjiWLtojCfluuA"/>
+<button class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md text-on-surface py-3 rounded-md opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+                                Add to Bag
+                            </button>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-[20px] text-on-surface group-hover:text-primary transition-colors">Signature Silk Blazer</h3>
+<span class="font-label-md text-label-md text-primary">$185.00</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star">star</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant opacity-60">(18)</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[11px]">Premium Clothing</p>
+</div>
+</div>
+<!-- Product Card 3: Salon Products -->
+<div class="group cursor-pointer" onclick="location.href='produto.html'">
+<div class="aspect-[4/5] mb-6 overflow-hidden relative rounded-lg bg-surface-container-low shadow-[0_15px_40px_rgba(121,85,86,0.05)] transition-transform duration-500 hover:-translate-y-2">
+<img alt="Botanical Hair Elixir" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A collection of luxury skincare and hair care products in frosted glass bottles with gold caps, arranged artiétically on a white marble surface. The lighting is bright and diffuse, creating a high-end spa aesthetic. Water droplets add a fresh, premium feel. Colors are neutral with warm gold highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR--kfyciL4WxYibWrz0FOnu88xTaXNGo5hu5ntF7XNIP_dvGxtUL-nSyYnALyWZNmGu_5LSOA0QJ2V1Ozwl_2HdASFiPPE2mHaXcaEtNGzkV3a1p1zonTN0nS_k2rLfEFbY227bgW6Uga5HSbwlvQSIm46I-agrPHjJjUksxpL92ZslP6h4B40ufIHpPDCQ8eRKf6lslKSqSlO3945dwUhxnEZqzGz1kZoVms1YOY0oBNGn7nboIDDKoDxZ7nJ4AWaS2sN9nwiyw"/>
+<button class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md text-on-surface py-3 rounded-md opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+                                Add to Bag
+                            </button>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-[20px] text-on-surface group-hover:text-primary transition-colors">Botanical Hair Elixir</h3>
+<span class="font-label-md text-label-md text-primary">$68.00</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant opacity-60">(124)</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[11px]">Salon Products</p>
+</div>
+</div>
+<!-- Additional Rows (Repeating with slight variations) -->
+<!-- Product Card 4 -->
+<div class="group cursor-pointer" onclick="location.href='produto.html'">
+<div class="aspect-[4/5] mb-6 overflow-hidden relative rounded-lg bg-surface-container-low shadow-[0_15px_40px_rgba(121,85,86,0.05)] transition-transform duration-500 hover:-translate-y-2">
+<img alt="Velvet Smoothing Mist" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Editorial portrait of a woman with glowing skin and long, perfectly styled waves. She is wearing a minimal silk top in a soft dusty rose color. The lighting is cinematic and soft, emphasizing her elegant features and the premium quality of the beauty services. Soft-focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYGA9-d5SxFZkJhoARmazTq5AOJC686x9qDjasfRPw6oD29vi0nS-qhyjwe-O1XrXFF-sVejGB9zj3B6DpLUkNA4v9hzyxULsb5gf6DBm8ZselOOI2TLQjIdTznUKfKXoKdlHOaBjgNcGkdhYb868AkYOgvWnBVTKoH0viGr8_zpnQIys46qTI3Y9SXmgrodAMXGPB8eMPbQ-lm95OHXoAdafb_z1Cu32qcGK0PuIKHHzUwmTK5edyx_1hzY8XsC8W_aaHsdCiV6I"/>
+<button class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md text-on-surface py-3 rounded-md opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+                                Add to Bag
+                            </button>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-[20px] text-on-surface group-hover:text-primary transition-colors">Velvet Smoothing Mist</h3>
+<span class="font-label-md text-label-md text-primary">$42.00</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star">star</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant opacity-60">(56)</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[11px]">Salon Products</p>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group cursor-pointer" onclick="location.href='produto.html'">
+<div class="aspect-[4/5] mb-6 overflow-hidden relative rounded-lg bg-surface-container-low shadow-[0_15px_40px_rgba(121,85,86,0.05)] transition-transform duration-500 hover:-translate-y-2">
+<img alt="Luxe Lounge Set" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A lifestyle shot of a woman in a flowy, high-end linen dress in a light taupe shade, walking through a minimalist garden with architectural clean lines. The sun is setting, casting a warm, golden glow across the scene. High-fashion aesthetic focusing on fabric movement and luxury vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Au6VBFLmmL8a5r-YxdVz96ymyYe0a1NYdvF1QmHR6Dr3RqKCW1hI8mUyFXTeJr7ZgCoFxGl21dIDUyg8YR_QRbI65hh_9U2YsdvwZVK1uG7BiNbvbxu70xFv_PvQvN5YT5ZQAn_GqiuFNVYgGOraBe6x36kSD1RiK2UglsyNoq79dQWjPLkNx1g_NR_xOKRR0uobhAF9q8tyW2IAvVVsIVdFtUBw3kB_gVo4jgi-4EFTQb2EuDLQ78kcuPFwNBshjxgb5GhXYhI"/>
+<button class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md text-on-surface py-3 rounded-md opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+                                Add to Bag
+                            </button>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-[20px] text-on-surface group-hover:text-primary transition-colors">Luxe Lounge Set</h3>
+<span class="font-label-md text-label-md text-primary">$120.00</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant opacity-60">(31)</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[11px]">Premium Clothing</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group cursor-pointer" onclick="location.href='produto.html'">
+<div class="aspect-[4/5] mb-6 overflow-hidden relative rounded-lg bg-surface-container-low shadow-[0_15px_40px_rgba(121,85,86,0.05)] transition-transform duration-500 hover:-translate-y-2">
+<img alt="Ceramic Styling Iron" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Macro photography of professional hair styling tools including a sleek rose gold straightener and a handcrafted wooden comb, resting on a plush white velvet cloth. The lighting highlights the metallic sheen and the high-quality craftsmanship of the tools. Modern, clean, and extremely upscale feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFeAsLsjstfa3OAbJ3iJ9INd6WH3bry30hQg3twBIzRtkTqLp3pXFI_SxLS0i1axNCQpFwt57iES9QiPI0_mbq5etmgXJBnoN8hLj-0aKUtzvbVJX98PeLpcBjEAvmX-LINIs-voYK3DK2Ks9ANGxKRhVmDn0ukd42sMdXOVbgxunNmuxhVKb6WEReq6pqf2ySoKtgig7ldnFTrE_KfiuNictt30Uz4BPLYFf0-VTL7D9OyfsfYGWquqIKKueft6IV1XZQ0gIp9o4"/>
+<button class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md text-on-surface py-3 rounded-md opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+                                Add to Bag
+                            </button>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-[20px] text-on-surface group-hover:text-primary transition-colors">Ceramic Styling Iron</h3>
+<span class="font-label-md text-label-md text-primary">$210.00</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant opacity-60">(89)</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[11px]">Accessories</p>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-20 flex justify-center items-center gap-4">
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="chevron_left">chevron_left</span>
+</button>
+<span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md">1</span>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container/20 transition-colors">
+<span class="font-label-md text-label-md text-on-surface">2</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container/20 transition-colors">
+<span class="font-label-md text-label-md text-on-surface">3</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 md:hidden px-4 pb-safe bg-surface/80 dark:bg-surface-container-highest/80 backdrop-blur-lg border-t border-outline-variant/20 shadow-[0_-10px_40px_rgba(121,85,86,0.08)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span><span class="font-label-md text-label-md" onclick="location.href='index.html'">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim bg-primary-container/20 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span><span class="font-label-md text-label-md" onclick="location.href='loja.html'">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="spa">spa</span><span class="font-label-md text-label-md" onclick="location.href='index.html#servicos'">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span><span class="font-label-md text-label-md" onclick="location.href='perfil.html'">Account</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center space-y-8 bg-surface-container-low border-t border-outline-variant/30">
+<div class="font-headline-md text-headline-md text-on-surface tracking-tight"><a href="index.html" class="hover:opacity-80">Mercy Beauty</a></div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Contact Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Careers</a>
+</div>
+<div class="flex gap-6 mt-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="mail">mail</span></a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2024 Mercy Beauty. All rights reserved.</p>
+</footer>
+<script>
+        // Micro-interactions and subtle scroll effects
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+
+        // Add to Bag Button Animation
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mousedown', function() {
+                this.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', function() {
+                this.classList.remove('scale-95');
+            });
+            button.addEventListener('mouseleave', function() {
+                this.classList.remove('scale-95');
+            });
+        });
+    </script>
+</body></html>

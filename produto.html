@@ -1,0 +1,391 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mercy Beauty | Luxury Hair Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1b1c1b",
+                    "on-tertiary-fixed": "#1f1b14",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#403a33",
+                    "surface-container-high": "#eae8e6",
+                    "outline-variant": "#d4c2c2",
+                    "tertiary-container": "#aca49a",
+                    "surface-variant": "#e4e2e0",
+                    "on-primary-fixed": "#2e1415",
+                    "surface-dim": "#dbdad8",
+                    "surface-container-highest": "#e4e2e0",
+                    "tertiary": "#645d55",
+                    "on-primary-container": "#523333",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "inverse-on-surface": "#f2f0ee",
+                    "primary-fixed": "#ffdad9",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#efedec",
+                    "on-surface": "#1b1c1b",
+                    "surface": "#fbf9f7",
+                    "surface-tint": "#795556",
+                    "secondary-container": "#fed488",
+                    "inverse-surface": "#30302f",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "primary-container": "#c69b9b",
+                    "secondary": "#775a19",
+                    "primary-fixed-dim": "#e9bbbb",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#5f3e3f",
+                    "on-tertiary-fixed-variant": "#4c463e",
+                    "tertiary-fixed-dim": "#cec5bb",
+                    "tertiary-fixed": "#ebe1d6",
+                    "background": "#fbf9f7",
+                    "on-error": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#e9bbbb",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f5f3f1",
+                    "on-secondary-fixed": "#261900",
+                    "primary": "#795556",
+                    "surface-bright": "#fbf9f7",
+                    "outline": "#827473",
+                    "on-surface-variant": "#504444",
+                    "secondary-fixed": "#ffdea5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "body-lg": ["DM Sans"],
+                    "headline-lg-mobile": ["Bodoni Moda"],
+                    "label-md": ["DM Sans"],
+                    "headline-md": ["Bodoni Moda"],
+                    "display-lg": ["Bodoni Moda"],
+                    "headline-lg": ["Bodoni Moda"],
+                    "body-md": ["DM Sans"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(251, 249, 247, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d4c2c2;
+            border-radius: 10px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto bg-surface/70 dark:bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30 dark:border-outline/20 shadow-sm shadow-primary/5">
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md text-on-surface dark:text-surface-bright tracking-tight">Mercy Beauty</span>
+<nav class="hidden md:flex gap-6">
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="loja.html">Loja</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#servicos">Serviços</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Sobre</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<button class="p-2 hover:opacity-80 transition-opacity" onclick="location.href='checkout.html'"><span class="material-symbols-outlined text-on-surface-variant">shopping_bag</span></button>
+<button class="p-2 hover:opacity-80 transition-opacity" onclick="location.href='perfil.html'"><span class="material-symbols-outlined text-on-surface-variant">person</span></button>
+</div>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md hover:opacity-90 transition-all active:scale-95">Agendar Agora</button>
+</div>
+</header>
+<main class="pt-24 pb-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Breadcrumbs -->
+<nav class="mb-8 opacity-60">
+<ol class="flex items-center gap-2 font-label-md text-label-md uppercase tracking-widest">
+<li class=""><a class="hover:text-primary" href="index.html">Início</a></li>
+<li><span class="material-symbols-outlined text-[12px]">chevron_right</span></li>
+<li class=""><a class="hover:text-primary" href="loja.html">Loja</a></li>
+<li><span class="material-symbols-outlined text-[12px]">chevron_right</span></li>
+<li class="text-on-surface">Cabelo Virgem de Luxo</li>
+</ol>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-16 items-start">
+<!-- Gallery Section (Asymmetric Layout) -->
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="md:col-span-2 aspect-[4/5] overflow-hidden rounded-xl shadow-sm">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 cursor-zoom-in" data-alt="A high-fashion portrait of a woman with long, lustrous dark hair cascading over her shoulders. The setting is a minimalist, brightly lit luxury boutique with soft golden accents and frosted glass textures. The lighting is editorial and soft, emphasizing the natural shine and silky texture of the hair extensions. The aesthetic is modern luxury with a warm, sophiéticated palette of dusty rose and neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwmpawNLyHpEHLUFzpuO5SAzJ7GllWyKN3mzRTbaw9PMxrTKobNBcoMO_niNUxS9KyhpHH2K3OTeFKdYgwtch6gnUrg7Se-xnV65UQGqAB_ltrJfuYzdC9LktQU7bl6NGxx4Fz_f1nwFqWYcyPuDeNbvyY3FqlSZ8gfnhNGKrCPPQMFsXAw7N98zPNmYdM-6xFhbb9mEk2uMV0HewbJbZD7rNZFObW79lP95iMAZuFoQRJeykR-yz9C3ZeUAqdKjaMKEORXOJYpqs">
+</div>
+<div class="aspect-square overflow-hidden rounded-xl shadow-sm">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 cursor-zoom-in" data-alt="A macro detail shot showing the intricate texture and weave of premium human hair extensions. The lighting is high-key and focused, highlighting the individual strands and the consistent color depth. The background is a blurred, high-end salon interior with soft, ambient rose-gold lighting and elegant minimal decor. The overall mood is one of pure luxury and high-quality craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP0cR4Ly0go5X9vxMR4vkIpOppTcvcr8j8Wgf64Sdi-YfHEmWbe7kxIBl2EvpmuUHud8RT844BpZNH5p0YoNAT19mo4BlcFtR34x8gc1q1YhOndE0W-PB5lGeMssJbT7onSgERxFc8ShypC88NwJ9ov9FAE1tlLYKOLeVBKBYhAb01vVi05sdgbwPUxUC9rLGoPFiT9YZBHfQ1gAP91OJGai5dhz_6ep4POaG8jfojYD1KL2Q-VDT5B_Xbn8MhH6V9tar5_8v5GF8">
+</div>
+<div class="aspect-square overflow-hidden rounded-xl shadow-sm">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 cursor-zoom-in" data-alt="A beautiful close-up of hair being styled with luxury grooming tools. The focus is on the silky movement of the dark hair, illuminated by soft studio lighting that creates a gentle glow. The environment suggests an exclusive beauty studio with a clean, gallery-like atmosphere. The color palette features warm creams, soft golds, and subtle dusty rose highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQFSKdrK9vAevXa8FcaTLElOdTi3PJh7CbgllWBT_ta2VV9lrAYcvGfavcFbTDnwZKSVyvribEcRGjs_UQeiTA9VcqCQgKo51xiQDd_1piMVZ767J-WNvI8Nhrus0Rn4ZsYcVolxuKh8lHzDpScNR2kcz0KQ4stydPD4ks6BuZHchc-jCmhe2uvcQllYxdV3nefQuVvcPN_k17k2uS2zEMsRSrA-HYG70wF-CEa_nTajMujOWjVIV-efmannKsOX-f2efvQcwywaE">
+</div>
+</div>
+<!-- Product Details Panel -->
+<div class="lg:col-span-5 lg:sticky lg:top-32">
+<div class="space-y-8">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="bg-secondary-container text-on-secondary-container font-label-md text-label-md px-3 py-1 rounded-full uppercase tracking-tighter">Em estoque</span>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="ml-2 font-label-md text-label-md opacity-60">(48 Avaliações)</span>
+</div>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-2">Trama de Seda Virgem Elite</h1>
+<p class="text-primary font-headline-md text-headline-md">$280.00 — $450.00</p>
+</div>
+<div class="space-y-4">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Nossas exclusivas Tramas de Seda Virgem são obtidas de forma ética e meticulosamente processadas para manter o alinhamento natural das cutsculas. Experimente uma suavidade inigualável, movimento natural e um acabamento brilhante que dura mais de 24 meses com os cuidados adequados.</p>
+</div>
+<!-- Variant Selectors -->
+<div class="space-y-6">
+<!-- Texture Selection -->
+<div>
+<label class="font-label-md text-label-md uppercase mb-3 block opacity-60">Textura</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-5 py-2 border border-primary text-primary font-label-md text-label-md rounded-full bg-primary-container/10 transition-all">Liso de Seda</button>
+<button class="px-5 py-2 border border-outline-variant text-on-surface-variant font-label-md text-label-md rounded-full hover:border-primary transition-all">Ondas Naturais</button>
+<button class="px-5 py-2 border border-outline-variant text-on-surface-variant font-label-md text-label-md rounded-full hover:border-primary transition-all">Cachos Profundos</button>
+</div>
+</div>
+<!-- Color Selection -->
+<div>
+<label class="font-label-md text-label-md uppercase mb-3 block opacity-60">Cor</label>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full border-2 border-primary p-0.5" title="Natural Black">
+<div class="w-full h-full rounded-full bg-[#1b1c1b]"></div>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant p-0.5 hover:scale-110 transition-transform" title="Mocha Brown">
+<div class="w-full h-full rounded-full bg-[#3d2b1f]"></div>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant p-0.5 hover:scale-110 transition-transform" title="Honey Blonde">
+<div class="w-full h-full rounded-full bg-[#d4a76a]"></div>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant p-0.5 hover:scale-110 transition-transform" title="Iced Platinum">
+<div class="w-full h-full rounded-full bg-[#e8e4e1]"></div>
+</button>
+</div>
+</div>
+<!-- Size Selection -->
+<div>
+<label class="font-label-md text-label-md uppercase mb-3 block opacity-60">Comprimento (Polegadas)</label>
+<div class="grid grid-cols-4 gap-2">
+<button class="py-3 border border-outline-variant rounded-lg font-label-md hover:border-primary transition-all">16"</button>
+<button class="py-3 border border-primary bg-primary/5 rounded-lg font-label-md text-primary font-bold">18"</button>
+<button class="py-3 border border-outline-variant rounded-lg font-label-md hover:border-primary transition-all">20"</button>
+<button class="py-3 border border-outline-variant rounded-lg font-label-md hover:border-primary transition-all">22"</button>
+<button class="py-3 border border-outline-variant rounded-lg font-label-md hover:border-primary transition-all">24"</button>
+<button class="py-3 border border-outline-variant rounded-lg font-label-md hover:border-primary transition-all">26"</button>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-3 pt-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center border border-outline-variant rounded-full px-4 py-2">
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-md">remove</span></button>
+<span class="w-8 text-center font-label-md">1</span>
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-md">add</span></button>
+</div>
+<button class="flex-1 bg-primary text-on-primary py-4 rounded-full font-label-md text-label-md uppercase tracking-widest hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95">Adicionar ao Carrinho</button>
+</div>
+<button class="w-full border border-primary text-primary py-4 rounded-full font-label-md text-label-md uppercase tracking-widest hover:bg-primary/5 transition-all">Lista de Desejos</button>
+</div>
+<!-- Info Toggles -->
+<div class="border-t border-outline-variant/30 mt-8">
+<details class="group border-b border-outline-variant/30 py-4 cursor-pointer">
+<summary class="flex items-center justify-between font-label-md text-label-md uppercase tracking-tight list-none">Envio e Devolusues <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span></summary>
+<div class="pt-4 font-body-md text-body-md opacity-70 leading-relaxed">Frete expresso gratuito em todos os pedidos acima de $300. Devolusues aceitas em até 14 dias para produtos nuo abertos e em condisues originais.</div>
+</details>
+<details class="group border-b border-outline-variant/30 py-4 cursor-pointer">
+<summary class="flex items-center justify-between font-label-md text-label-md uppercase tracking-tight list-none">Guia de Cuidados <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span></summary>
+<div class="pt-4 font-body-md text-body-md opacity-70 leading-relaxed">Lave a cada 2-3 semanas com shampoo sem sulfato. Hidratação profunda regular e minimize a exposisso ao calor para prolongar a longevidade.</div>
+</details>
+</div>
+</div>
+</div>
+</div>
+<!-- Reviews Section -->
+<section class="mt-section-gap">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-4">Depoimentos de Clientes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Experisncias reais da nossa comunidade exigente. Cada mecha conta uma história de confiança e luxo.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right">
+<p class="font-headline-md text-headline-md text-primary">4.8</p>
+<p class="font-label-md text-label-md opacity-60">Avaliasso Global</p>
+</div>
+<button class="bg-surface-container-high px-8 py-4 rounded-full font-label-md text-label-md hover:bg-surface-variant transition-colors">Escrever Avaliasso</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Review Card 1 -->
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[0_30px_50px_rgba(121,85,86,0.05)] hover:-translate-y-1 transition-transform duration-300">
+<div class="flex items-center gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+</div>
+<p class="font-body-md text-body-md italic mb-6">"A qualidade mais incrsvel que js experimentei. A trama de seda se mistura perfeitamente com meu cabelo natural. Com certeza vale o investimento."</p>
+<div class="flex items-center gap-4 border-t border-outline-variant/20 pt-6">
+<div class="w-10 h-10 rounded-full bg-primary-container/30 flex items-center justify-center font-bold text-primary">EJ</div>
+<div>
+<p class="font-label-md text-label-md font-bold">Elena J.</p>
+<p class="text-[12px] opacity-50 uppercase tracking-widest">Comprador Verificado</p>
+</div>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[0_30px_50px_rgba(121,85,86,0.05)] hover:-translate-y-1 transition-transform duration-300">
+<div class="flex items-center gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+</div>
+<p class="font-body-md text-body-md italic mb-6">"Como estilista profissional, ss recomendo Mercy Beauty aos meus clientes VIP. A longevidade e o brilho são inigualsveis na indsstria."</p>
+<div class="flex items-center gap-4 border-t border-outline-variant/20 pt-6">
+<div class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center font-bold text-secondary">MS</div>
+<div>
+<p class="font-label-md text-label-md font-bold">Marcus S.</p>
+<p class="text-[12px] opacity-50 uppercase tracking-widest">Estilista Master</p>
+</div>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[0_30px_50px_rgba(121,85,86,0.05)] hover:-translate-y-1 transition-transform duration-300">
+<div class="flex items-center gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined fill-icon text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="font-body-md text-body-md italic mb-6">"Obcecada com a textura Body Wave. Mantsm o cacho lindamente mesmo com umidade. A entrega foi rspida e a embalagem s deslumbrante."</p>
+<div class="flex items-center gap-4 border-t border-outline-variant/20 pt-6">
+<div class="w-10 h-10 rounded-full bg-tertiary-container/30 flex items-center justify-center font-bold text-tertiary">LV</div>
+<div>
+<p class="font-label-md text-label-md font-bold">Leila V.</p>
+<p class="text-[12px] opacity-50 uppercase tracking-widest">Compradora Verificada</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 md:hidden px-4 pb-safe bg-surface/80 dark:bg-surface-container-highest/80 backdrop-blur-lg border-t border-outline-variant/20 shadow-[0_-10px_40px_rgba(121,85,86,0.08)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-[10px]">Início</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim bg-primary-container/20 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined" onclick="location.href='loja.html'">storefront</span><span class="font-label-md text-[10px]">Loja</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60" href="#">
+<span class="material-symbols-outlined">spa</span>
+<span class="font-label-md text-[10px]">Serviços</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60" href="#">
+<span class="material-symbols-outlined" onclick="location.href='perfil.html'">person</span><span class="font-label-md text-[10px]">Conta</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center space-y-8 bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant/30">
+<div class="space-y-4">
+<span class="font-headline-md text-headline-md text-on-surface">Mercy Beauty</span>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Polética de Privacidade</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Termos de Serviso</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Fale Conosco</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Carreiras</a>
+</div>
+</div>
+<p class="text-on-surface-variant opacity-60 font-body-md text-body-md">A 2024 Mercy Beauty. Todos os direitos reservados.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-surface hover:text-primary transition-colors shadow-sm" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-surface hover:text-primary transition-colors shadow-sm" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</footer>
+<script>
+        // Simple Interaction Script
+        document.querySelectorAll('details').forEach((el) => {
+            el.addEventListener('click', (e) => {
+                if (el.open) return;
+                document.querySelectorAll('details').forEach((other) => {
+                    if (other !== el) other.open = false;
+                });
+            });
+        });
+
+        // Add to bag animation
+        const addToBagBtn = document.querySelector('button.bg-primary.text-on-primary');
+        if (addToBagBtn) {
+            addToBagBtn.addEventListener('click', () => {
+                const originalText = addToBagBtn.innerText;
+                addToBagBtn.innerText = 'Added to Bag';
+                addToBagBtn.classList.add('bg-secondary');
+                setTimeout(() => {
+                    addToBagBtn.innerText = originalText;
+                    addToBagBtn.classList.remove('bg-secondary');
+                }, 2000);
+            });
+        }
+    </script>
+
+
+</body></html>

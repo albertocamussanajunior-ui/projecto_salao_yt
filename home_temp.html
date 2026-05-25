@@ -1,0 +1,360 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        body {
+            scroll-behavior: smooth;
+        }
+        .card-shadow {
+            box-shadow: 0 20px 40px -15px rgba(121, 85, 86, 0.08);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1b1c1b",
+                        "on-tertiary-fixed": "#1f1b14",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#403a33",
+                        "surface-container-high": "#eae8e6",
+                        "outline-variant": "#d4c2c2",
+                        "tertiary-container": "#aca49a",
+                        "surface-variant": "#e4e2e0",
+                        "on-primary-fixed": "#2e1415",
+                        "surface-dim": "#dbdad8",
+                        "surface-container-highest": "#e4e2e0",
+                        "tertiary": "#645d55",
+                        "on-primary-container": "#523333",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#785a1a",
+                        "inverse-on-surface": "#f2f0ee",
+                        "primary-fixed": "#ffdad9",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#efedec",
+                        "on-surface": "#1b1c1b",
+                        "surface": "#fbf9f7",
+                        "surface-tint": "#795556",
+                        "secondary-container": "#fed488",
+                        "inverse-surface": "#30302f",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "primary-container": "#c69b9b",
+                        "secondary": "#775a19",
+                        "primary-fixed-dim": "#e9bbbb",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#5f3e3f",
+                        "on-tertiary-fixed-variant": "#4c463e",
+                        "tertiary-fixed-dim": "#cec5bb",
+                        "tertiary-fixed": "#ebe1d6",
+                        "background": "#fbf9f7",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#e9bbbb",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f5f3f1",
+                        "on-secondary-fixed": "#261900",
+                        "primary": "#795556",
+                        "surface-bright": "#fbf9f7",
+                        "outline": "#827473",
+                        "on-surface-variant": "#504444",
+                        "secondary-fixed": "#ffdea5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["DM Sans"],
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "label-md": ["DM Sans"],
+                        "headline-md": ["Bodoni Moda"],
+                        "display-lg": ["Bodoni Moda"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "body-md": ["DM Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm shadow-primary/5">
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md text-on-surface tracking-tight">Mercy Beauty</span>
+<nav class="hidden md:flex gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Loja</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-md text-label-md" href="#">Serviços</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-md text-label-md" href="#">Sobre</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-4">
+<span class="material-symbols-outlined text-on-surface cursor-pointer hover:opacity-80 transition-opacity">shopping_bag</span>
+<span class="material-symbols-outlined text-on-surface cursor-pointer hover:opacity-80 transition-opacity">person</span>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md hover:opacity-90 active:scale-95 duration-200 transition-all">Agende Agora</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Image" class="w-full h-full object-cover brightness-[0.9]" data-alt="A high-end editorial fashion shot of a woman with radiant skin and soft, minimalist makeup. She is posed against a warm, neutral-toned architectural background with soft natural sunlight creating long, elegant shadows. The overall mood is luxurious, serene, and sophisticated, perfectly matching a dusty rose and soft gold color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcJtI6Os-GsOS3xjnSMSLDrCHlUBSiupmIyxLVHZMx5zkaU-gOrB-M9k4IIqykSnF5EaWd2Vtwn_yNiymwAr0EWh6Bw5Hbd1G6QpG9Y8VwlULoiDopCvI5EyXrDCH2ph9uEhotH5LoQnScEO9J6x9FbyZDSW6BuYTYVu811mA6C-_Dn4SgFpTdIMZo_TWpSG1kkP-NDj6jdHnKYwJy-11y8G5JwXo29FyFLED6c0j7LkDQZMBgE0k0v7vpS2KaiN-bjWAtqp7r5ic">
+<div class="absolute inset-0 bg-gradient-to-r from-background/60 via-background/20 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="max-w-2xl space-y-6">
+<span class="inline-block px-4 py-1 bg-secondary-container/30 text-secondary border border-secondary/20 rounded-full font-label-md text-label-md tracking-widest uppercase">Oferta Limitada</span>
+<h1 class="font-display-lg text-display-lg text-on-surface leading-tight">Ilumine Sua <br>Radiância Interior.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Descubra a interseção entre a ciência de cuidados com a pele de alto padrão e rituais de beleza artesanais. Aproveite 20% de desconto no seu primeiro tratamento facial de luxo.</p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md hover:shadow-lg transition-all active:scale-95">Explorar Coleções</button>
+<button class="border border-secondary text-secondary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-secondary/5 transition-all tracking-[0.1em]">VER SERVIÇOS</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Category Bento -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Category 1: Hair -->
+<div class="group relative aspect-[4/5] md:aspect-square overflow-hidden rounded-xl cursor-pointer">
+<img alt="Hair Care" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of shimmering, silky hair being styled in a high-end salon. The lighting is soft and focused, emphasizing the texture and health of the hair. Neutral cream and gold tones dominate the scene, reflecting a sense of premium hair care and expert styling in a minimalist setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkB_c650XDnpmPYYcU6tlVzfbAcwRr_OUHaCbvWCGjDU3Q31T9SIXT3xmH85iSBahsvLB0iFH6c_ZHgfKyVXaRzN_AUyFtdjhJyO-z6dtc4Iefz7zFMGJPGNctIWABEHfVZWKTNdVsZJ7Y-SflA-DHIapH3N1ffTY0ElsHszc6IomEgVjP6HNvj1UAZ4I2b93-z0TmyXLjQYDiv0EAyESHSKNmsmUmRMh2PpP8lRV11mjM--7qsjzPEGdqsy8QeHkjJ8NwybMhTY8">
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="font-headline-md text-headline-md text-white">Cuidados com o Cabelo</h3>
+<p class="font-label-md text-label-md text-white/80 mt-2 uppercase tracking-wider">Cortes e Cores Artesanais</p>
+</div>
+</div>
+<!-- Category 2: Clothing (Center Large) -->
+<div class="group relative aspect-[4/5] md:aspect-square overflow-hidden rounded-xl cursor-pointer">
+<img alt="Apparel" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist display of premium silk and linen garments hanging on a brass rack in an airy boutique. The scene is bathed in bright, soft light, highlighting the exquisite fabric textures and sophisticated neutral colors. The aesthetic is editorial and luxurious, emphasizing high-end fashion and curation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK0NNPDrEZUcXrSOLyh04-sF8fmaXEMpD_iMFyZO4GKAn1r38f7BaRUBeBsUVVgchGyDwahb3jdm1taZrTsE4nUlXSs29YKEhBadkK3Jz8R51_ae3QrF_3Q4UEHqT6zwqvCHM0mwfGu-48662EBo2MfvN-3tpLxyT_HAhX1zxhQipbP28bEGFpwm94MuhemYWegFBAGdkxJjgxQ8rLTuxjBI_cBSiQRDry0s9WZ-64auCetnAs3Det83lm0iSTDbRK3KHlDQ91VVY">
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="font-headline-md text-headline-md text-white">Boutique</h3>
+<p class="font-label-md text-label-md text-white/80 mt-2 uppercase tracking-wider">Coleções Curadas</p>
+</div>
+</div>
+<!-- Category 3: Cosmetics -->
+<div class="group relative aspect-[4/5] md:aspect-square overflow-hidden rounded-xl cursor-pointer">
+<img alt="Cosmetics" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant glass bottles of luxury skincare serums and cosmetics arranged on a marble surface. Soft, diffused lighting creates gentle reflections on the glass, suggesting purity and premium quality. The color palette consists of soft roses, whites, and gold accents, evoking a high-end apothecary feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApyDzOZLpenju5AGIb7KatL7xElqhIe8OvgZloOshvfZJRm7e5EX0DW8Z5gYRBVteZS32dG2PkEvxTi60NsVgnOTnx3m8ieLqE6TfsFSGcPz4Dnr-5zzK9RC0sutrQMgE14bkXq9sN_pLZtrBQ-9M8MGLYmj2i0_SJf7Ce5ZCH0VahT2XP-Kq9zL4Ng2h-zPlvFpAcg7f-iRG1emT-FeW7_TzP5NtnExBkVWreeCq19OtFfp4WxDdurYcBsprhIiwMaCuEjUhTJZQ">
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="font-headline-md text-headline-md text-white">Cosméticos</h3>
+<p class="font-label-md text-label-md text-white/80 mt-2 uppercase tracking-wider">Skincare Luminoso</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-section-gap bg-surface-container-low px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div class="space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">A Coleção Assinatura</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Delicie-se com os nossos essenciais de beleza mais procurados, selecionados para o conhecedor moderno.</p>
+</div>
+<a class="hidden md:block font-label-md text-label-md text-primary border-b border-primary pb-1 tracking-widest uppercase hover:opacity-70 transition-all" href="#">Ver Todos os Produtos</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="bg-surface p-4 rounded-xl card-shadow transition-transform duration-300 hover:-translate-y-2">
+<div class="aspect-[3/4] overflow-hidden rounded-lg mb-6">
+<img alt="Radiance Serum" class="w-full h-full object-cover" data-alt="A minimalist studio shot of a high-end facial oil bottle with a golden dropper. The product is placed on a textured stone block under warm, soft-key lighting that emphasizes the clarity of the oil and the elegant typography of the label. The style is very clean, luxurious, and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmZtLECjJFw8OdPd4B7dL5wCg0AZPDDVcEw0DXf9IBC9f5cVK4ysBBDkvTKq297UVbk4QgQsT4yRRm1xULKXQwNgm3n7ZE0YHfZdgSjE7bBn8yIUyLHMnjzkRZTjthY0pNn6DV9V_mKrv8FoFXN0jJPH157Mh6REXuof8lk9qly26ef1OaRC8REvVeENpHUU3601TlzaKvF1qwwdCzlujmj9-I6pNZFIlYQG2raQGWpqFgMWeOIkEB34uydnueEI0BfnqAZcpRREw">
+</div>
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase text-xs">Skincare</span>
+<h3 class="font-body-lg text-body-lg font-medium">Óleo Elixir Radiante</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">$85.00</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface p-4 rounded-xl card-shadow transition-transform duration-300 hover:-translate-y-2">
+<div class="aspect-[3/4] overflow-hidden rounded-lg mb-6">
+<img alt="Shadow Palette" class="w-full h-full object-cover" data-alt="A luxurious makeup palette featuring shimmering earthy tones, displayed on a clean white linen fabric. The morning sun casts soft, long shadows across the scene, highlighting the fine texture of the cosmetic powders. The aesthetic is high-fashion and sophisticated, using a dusty rose and gold color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuNOlDCTGgfVZHIb5o_Rgr9Pz-kfxYHyugOl7VHVnj1UjoAtWI9dLtA5JMfnWtKtrlD9fIntB1FL_LcXK8Eu0diIfpCGZwLm3wBMbIwX1DurOZHQwtTpmnR_PVOHL9vwv7D0kASOayy1-aBzVtR-jdFw77-Yk_0e20rF27un2CemLiscrPwuS1UPUSbhXQFBe-DLl4vZioN01whyh2hv9pbz254o8opznvv9TNyCEY7stkseb9kWMPWkSQ7QUav5RNX-kjNAX-658">
+</div>
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase text-xs">Maquiagem</span>
+<h3 class="font-body-lg text-body-lg font-medium">Paleta Terra Cota</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">$64.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface p-4 rounded-xl card-shadow transition-transform duration-300 hover:-translate-y-2">
+<div class="aspect-[3/4] overflow-hidden rounded-lg mb-6">
+<img alt="Moisture Balm" class="w-full h-full object-cover" data-alt="A minimalist white ceramic jar of high-end face cream with a gold lid, set against a background of soft beige plaster walls. Diffused shadows from a nearby plant fall across the jar, creating a tranquil, spa-like atmosphere. The lighting is bright and airy, reflecting modern luxury and visual comfort." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvQlstxkuch_lfibBfMq10BPcNCHT46rQkuTMOCFvNTJ41bO-78UWFU_uk56IF3qU8shSRRYsrdhzexFJZnlriSe_MSQED_m7bG4kzlGven9XH807mlBc1i50c6wAHZBkQhtnUatGzh0tJoek6VvJQNKPpG6bTfJIvMR1BdvFU7Y7R4m7-xjiD3aX__Ld5ZzuKW4NS4jbReMUeRklqfbgJjHLD6VDXA0dWvb1WfWf54jP_nmUI03dcruyCNNAsg0ThysvEGN7Ehq4">
+</div>
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase text-xs">Corpo</span>
+<h3 class="font-body-lg text-body-lg font-medium">Bálsamo de Seda Hidratante</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">$72.00</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface p-4 rounded-xl card-shadow transition-transform duration-300 hover:-translate-y-2">
+<div class="aspect-[3/4] overflow-hidden rounded-lg mb-6">
+<img alt="Fragrance" class="w-full h-full object-cover" data-alt="A chic glass perfume bottle with a minimalist black label and a heavy metallic cap. It is positioned on a reflective mirror surface, surrounded by soft white flower petals. The lighting is cinematic and high-key, creating an aura of exclusivity and refined taste in a modern luxury style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnZU5EaHd8z5Brk0wnr_dBQLJelYkh78BTvI-8QFNmxN7EnSWeK8nklvwSb_uAtxpQWhcipNS20evLUdM-6a0nDDsxDkPfcN9M_ePOIRabXU-22PJlwyGRnTwwqUDbRliI_Et66k_KJA_xdz3_j5XsoKdGiph36MGUuT383K8FPApXFaY2PJpAhhsvYEhX4wHMMepeW2DbFt8GpYXaYfX_rEizpjkXQvYfgXGvxkJxA1qwrwbGdcYiBe7EXJD5FHrOb8ljmg3-DPo">
+</div>
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase text-xs">Fragrância</span>
+<h3 class="font-body-lg text-body-lg font-medium">Pétala e Oud Nº 5</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">$110.00</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="lg:w-1/2 relative">
+<div class="relative z-10 rounded-2xl overflow-hidden aspect-[4/5] card-shadow">
+<img alt="Spa Treatment" class="w-full h-full object-cover" data-alt="A professional aesthetician performing a luxury facial treatment on a client in a serene, minimalist spa room. The environment is clean and clinical yet inviting, with soft ambient lighting and textures of white linens and warm wood. The overall mood is one of extreme relaxation and high-end professional care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhdFi58D1Vn3ict5RhseAUy1_XWHT0YEQ-oD3abGNNxEip72pt0Qkh3GNG_WIXovT5-RlrYAmdks8m53uh-oW9AsR67kBIFLJ_YR_HkKIU4YhlEMCprfAbeouNBAdk9hUYU6bje3Jt7p8bEGeKnJfU0Wml4iMVQ7ROI_IhP6qiGLKpBzjHsdzrMgWRL_kVba4OHKBC2tmIA721j8v6gSAaBRkamZ1o5TlQgF0xrn3IIP0fEn6kED9a3otzhrefw_JiVsSF8Ttq2cc">
+</div>
+<!-- Asymmetric overlapping element -->
+<div class="absolute -bottom-10 -right-10 hidden md:block w-64 h-64 bg-primary-container/20 rounded-2xl -z-0"></div>
+<div class="absolute top-10 -left-10 hidden md:block w-32 h-32 border border-secondary/30 rounded-full -z-0"></div>
+</div>
+<div class="lg:w-1/2 space-y-12">
+<div class="space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">A Experiência no Salão</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Redefinimos a beleza através de uma seleção curada de serviços exclusivos, entregues por mestres em seu ofício em um santuário de silêncio e estilo.</p>
+</div>
+<div class="space-y-6">
+<!-- Service Item -->
+<div class="flex justify-between items-center py-6 border-b border-outline-variant/30 hover:bg-surface-container-low/50 transition-all px-4 rounded-lg group cursor-pointer">
+<div class="space-y-1">
+<h4 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">Arte Capilar Sob Medida</h4>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">90 Mins • Consulta Incluída</p>
+</div>
+<span class="font-body-lg text-body-lg text-primary">$120+</span>
+</div>
+<!-- Service Item -->
+<div class="flex justify-between items-center py-6 border-b border-outline-variant/30 hover:bg-surface-container-low/50 transition-all px-4 rounded-lg group cursor-pointer">
+<div class="space-y-1">
+<h4 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">Ritual Facial Luminoso</h4>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">60 Mins • Hidratação Profunda</p>
+</div>
+<span class="font-body-lg text-body-lg text-primary">$150</span>
+</div>
+<!-- Service Item -->
+<div class="flex justify-between items-center py-6 border-b border-outline-variant/30 hover:bg-surface-container-low/50 transition-all px-4 rounded-lg group cursor-pointer">
+<div class="space-y-1">
+<h4 class="font-headline-md text-headline-md group-hover:text-primary transition-colors">Manicure de Precisão</h4>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">45 Mins • Acabamento em Gel</p>
+</div>
+<span class="font-body-lg text-body-lg text-primary">$65</span>
+</div>
+</div>
+<button class="bg-primary text-on-primary px-10 py-5 rounded-full font-label-md text-label-md hover:shadow-xl transition-all active:scale-95">Agende seu Horário</button>
+</div>
+</div>
+</section>
+<!-- Quick Booking CTA -->
+<section class="py-section-gap px-margin-mobile">
+<div class="max-w-container-max mx-auto bg-primary py-20 px-8 md:px-20 rounded-[2rem] text-center space-y-8 relative overflow-hidden">
+<!-- Background Texture Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 0.5px, transparent 0.5px); background-size: 20px 20px;"></div>
+<h2 class="relative z-10 font-display-lg text-headline-lg md:text-display-lg text-on-primary">Pronta para a Transformação?</h2>
+<p class="relative z-10 font-body-lg text-body-lg text-on-primary/80 max-w-2xl mx-auto">Pule a espera e garanta seu horário preferido com nossos artistas especialistas hoje.</p>
+<div class="relative z-10 flex flex-col md:flex-row justify-center items-center gap-4 pt-4">
+<input class="w-full md:w-64 bg-white/10 border-b border-white/30 text-white placeholder:text-white/60 py-4 px-6 focus:outline-none focus:border-white transition-all text-label-md" placeholder="Seu Número de Telefone" type="text">
+<button class="w-full md:w-auto bg-white text-primary px-10 py-4 rounded-full font-label-md text-label-md hover:bg-secondary-container transition-all active:scale-95 shadow-xl">Reserva Rápida</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center space-y-8 bg-surface-container-low border-t border-outline-variant/30">
+<span class="font-headline-md text-headline-md text-on-surface">Mercy Beauty</span>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Política de Privacidade</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Termos de Serviço</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Fale Conosco</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Carreiras</a>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70">public</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70">alternate_email</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70">share</span>
+</div>
+<p class="text-on-surface-variant/60 font-body-md text-body-md">© 2024 Mercy Beauty. Todos os direitos reservados.</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 md:hidden px-4 pb-safe bg-surface/80 backdrop-blur-lg border-t border-outline-variant/20 shadow-[0_-10px_40px_rgba(121,85,86,0.08)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-primary bg-primary-container/20 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-md text-[10px]">Início</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-md text-[10px]">Loja</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60" href="#">
+<span class="material-symbols-outlined">spa</span>
+<span class="font-label-md text-[10px]">Serviços</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-60" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-[10px]">Conta</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for scroll effects
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.remove('bg-surface/70');
+                header.classList.add('bg-surface/90');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.add('bg-surface/70');
+                header.classList.remove('bg-surface/90');
+            }
+        });
+
+        // Simple parallax for hero
+        window.addEventListener('mousemove', (e) => {
+            const heroImg = document.querySelector('section img');
+            const x = (e.clientX / window.innerWidth - 0.5) * 20;
+            const y = (e.clientY / window.innerHeight - 0.5) * 20;
+            heroImg.style.transform = `scale(1.05) translate(${x}px, ${y}px)`;
+        });
+    </script>
+
+
+</body></html>

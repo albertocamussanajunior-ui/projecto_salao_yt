@@ -1,0 +1,336 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Checkout | Mercy Beauty</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=DM+Sans:ital,wght@0,100..1000;1,100..1000&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1b1c1b",
+                    "on-tertiary-fixed": "#1f1b14",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#403a33",
+                    "surface-container-high": "#eae8e6",
+                    "outline-variant": "#d4c2c2",
+                    "tertiary-container": "#aca49a",
+                    "surface-variant": "#e4e2e0",
+                    "on-primary-fixed": "#2e1415",
+                    "surface-dim": "#dbdad8",
+                    "surface-container-highest": "#e4e2e0",
+                    "tertiary": "#645d55",
+                    "on-primary-container": "#523333",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "inverse-on-surface": "#f2f0ee",
+                    "primary-fixed": "#ffdad9",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#efedec",
+                    "on-surface": "#1b1c1b",
+                    "surface": "#fbf9f7",
+                    "surface-tint": "#795556",
+                    "secondary-container": "#fed488",
+                    "inverse-surface": "#30302f",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "primary-container": "#c69b9b",
+                    "secondary": "#775a19",
+                    "primary-fixed-dim": "#e9bbbb",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#5f3e3f",
+                    "on-tertiary-fixed-variant": "#4c463e",
+                    "tertiary-fixed-dim": "#cec5bb",
+                    "tertiary-fixed": "#ebe1d6",
+                    "background": "#fbf9f7",
+                    "on-error": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#e9bbbb",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f5f3f1",
+                    "on-secondary-fixed": "#261900",
+                    "primary": "#795556",
+                    "surface-bright": "#fbf9f7",
+                    "outline": "#827473",
+                    "on-surface-variant": "#504444",
+                    "secondary-fixed": "#ffdea5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "body-lg": ["DM Sans"],
+                    "headline-lg-mobile": ["Bodoni Moda"],
+                    "label-md": ["DM Sans"],
+                    "headline-md": ["Bodoni Moda"],
+                    "display-lg": ["Bodoni Moda"],
+                    "headline-lg": ["Bodoni Moda"],
+                    "body-md": ["DM Sans"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background: rgba(251, 249, 247, 0.7);
+        }
+        input:focus {
+            outline: none;
+            border-bottom-color: #795556 !important;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30">
+<div class="font-headline-md text-headline-md text-on-surface tracking-tight"><a href="index.html" class="hover:opacity-80">Mercy Beauty</a></div>
+<div class="hidden md:flex gap-8 items-center"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="loja.html">Loja</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="index.html#servicos">Serviços</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Sobre</a></div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" onclick="location.href='checkout.html'">shopping_bag</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" onclick="location.href='perfil.html'">person</span>
+</div>
+</nav>
+<!-- Main Content Shell -->
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<header class="mb-12 text-center md:text-left">
+<h1 class="font-headline-lg text-headline-lg mb-2">Checkout</h1>
+<p class="text-on-surface-variant font-body-md opacity-80">Pagamento seguro e detalhes de entrega.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Shipping & Payment -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Section: Shipping Information -->
+<section>
+<div class="flex items-center gap-3 mb-8">
+<span class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">1</span>
+<h2 class="font-headline-md text-headline-md">Dados de Entrega</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-8">
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Nome Completo</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="Julianne Moore" type="text">
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Telefone</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="+1 (555) 000-0000" type="tel">
+</div>
+<div class="md:col-span-2 flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Endereço de Entrega</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="123 Serenity Boulevard, Apt 4B" type="text">
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Cidade</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="Los Angeles" type="text">
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">CEP</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="90001" type="text">
+</div>
+</div>
+</section>
+<!-- Section: Payment Method -->
+<section>
+<div class="flex items-center gap-3 mb-8">
+<span class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">2</span>
+<h2 class="font-headline-md text-headline-md">Forma de Pagamento</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+<button class="flex flex-col items-center justify-center p-6 rounded-xl border-2 border-primary bg-primary/5 transition-all" id="btn-card">
+<span class="material-symbols-outlined text-primary mb-2">credit_card</span>
+<span class="font-label-md text-label-md">Cartão de Crédito</span>
+</button>
+<button class="flex flex-col items-center justify-center p-6 rounded-xl border border-outline-variant hover:border-primary transition-all group" id="btn-pix">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-2">qr_code_2</span>
+<span class="font-label-md text-label-md">PIX</span>
+</button>
+<button class="flex flex-col items-center justify-center p-6 rounded-xl border border-outline-variant hover:border-primary transition-all group" id="btn-apple">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-2">account_balance_wallet</span>
+<span class="font-label-md text-label-md">Apple Pay</span>
+</button>
+</div>
+<div class="space-y-8 animate-in fade-in slide-in-from-top-4 duration-500" id="card-details">
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Nome no Cartão</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60 uppercase" placeholder="JULIANNE MOORE" type="text">
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2 relative">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Número do Cartão</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="0000 0000 0000 0000" type="text">
+<div class="absolute right-0 bottom-2 flex gap-2">
+<span class="material-symbols-outlined text-outline-variant">contactless</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Data de Validade</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="MM/YY" type="text">
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Número do Cartão</label>
+<input class="bg-transparent border-none p-0 text-on-surface placeholder:text-outline-variant/60" placeholder="***" type="password">
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary (Bento Style) -->
+<div class="lg:col-span-5">
+<div class="sticky top-28 space-y-6">
+<div class="bg-surface-container-low rounded-3xl p-8 shadow-sm shadow-primary/5 border border-outline-variant/20">
+<h3 class="font-headline-md text-headline-md mb-8">Resumo do Pedido</h3>
+<div class="space-y-6 mb-10">
+<!-- Item 1 -->
+<div class="flex gap-4">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="A macro close-up of a luxurious glass skincare bottle with a frosted texture and gold cap, set against a soft beige and white background. The lighting is ethereal and diffused, highlighting the elegant curves of the container. The overall aesthetic is minimalist, clean, and evokes a high-end spa experience with soft dusty rose accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTCMq5PE7lOiL8sTds_VD5aVlcELd7wLg4PMMsb8tFkCLqiRdD13xLznhHNzIibDEJrcKHq5cJwC3PNQiWm8lE9KGxkL2Gby1bqyBRXSq41SzX_k3oCnWRWMQeoR5MLTeYysO5eJZOiOde7PeqhdCWyI7wrsNdpZQEPtJhaOwr66gEf6Capx9X2R8qVrsKReXZWiE3pMgwpqWUw8pwOuT6GADDwcTLBygyXT3G7xVAihCymP8ZUjTkufRlkk_sd6UwMUQlRsFM5O0">
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h4 class="font-body-md text-on-surface">Rose Quartz Serum</h4>
+<p class="text-[12px] text-on-surface-variant opacity-70">30ml • Anti-Idade</p>
+<div class="flex justify-between items-center mt-1">
+<span class="font-label-md text-label-md">1x</span>
+<span class="font-body-md text-primary">$85.00</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="A minimalist composition showing a variety of high-end beauty product jars and bottles arranged on a white marble surface. Soft sunlight creates long, gentle shadows, casting a serene and peaceful mood. The color palette features whites, creams, and very subtle soft gold highlights, reflecting a premium boutique atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBxQ7EOXMs9Vp8QfMHm9snbtafhh_AtQga9Bri1VnzM8HwA3PAO4VE34RE2ttlsCGvTyEb3sn51tMubLejXF5buHbDp_z3GvWVba2EbVaBcbDgfUXucvHay6vqWKtNXHx8jdbTvwSXIypNcshQrpCLjIqe4oWhNmtRXbKP8AoYQyo1rFxmoJAyG69E6lGt5iwRmwn-i0rDYwShb1w61l0PROpAGz0KH8PXeQXuAvZ261MIK19gJpIeJZVZHjRvHUWGWOiIW2btEV4">
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h4 class="font-body-md text-on-surface">Gold Elixir Facial</h4>
+<p class="text-[12px] text-on-surface-variant opacity-70">Agendamento • 60 min</p>
+<div class="flex justify-between items-center mt-1">
+<span class="font-label-md text-label-md">1x</span>
+<span class="font-body-md text-primary">$120.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Price Tiers -->
+<div class="border-t border-outline-variant/30 pt-6 space-y-3">
+<div class="flex justify-between font-label-md text-label-md text-on-surface-variant">
+<span class="">Subtotal</span>
+<span class="">$205.00</span>
+</div>
+<div class="flex justify-between font-label-md text-label-md text-on-surface-variant">
+<span class="">Frete</span>
+<span class="">$12.00</span>
+</div>
+<div class="flex justify-between font-label-md text-label-md text-on-surface-variant">
+<span class="">Impostos</span>
+<span class="">$16.40</span>
+</div>
+<div class="flex justify-between font-headline-md text-headline-md pt-4 text-on-surface">
+<span class="">Total</span>
+<span class="">$233.40</span>
+</div>
+</div>
+<!-- Action -->
+<button class="w-full mt-10 bg-primary text-on-primary py-5 rounded-full font-label-md text-label-md uppercase tracking-widest hover:opacity-90 transition-all active:scale-95 flex items-center justify-center gap-2 group">
+<span class="">Finalizar Compra</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">lock</span>
+</button>
+<p class="mt-4 text-[11px] text-center text-on-surface-variant opacity-60">Sua transação é protegida por criptografia SSL de 256 bits.</p>
+</div>
+<!-- Trust Indicators -->
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-surface-container-highest/40 rounded-2xl flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span class="text-[11px] font-label-md uppercase tracking-tighter">Autenticidade Garantida</span>
+</div>
+<div class="p-4 bg-surface-container-highest/40 rounded-2xl flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<span class="text-[11px] font-label-md uppercase tracking-tighter">Embalagem de Luxo</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center space-y-8 bg-surface-container-low border-t border-outline-variant/30">
+<div class="font-headline-md text-headline-md text-on-surface">Mercy Beauty</div>
+<div class="flex flex-wrap justify-center gap-8"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Política de Privacidade</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Termos de Serviço</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Fale Conosco</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Carreiras</a></div>
+<div class="pt-8 text-on-surface-variant font-body-md opacity-60">© 2024 Mercy Beauty. Todos os direitos reservados.</div>
+</footer>
+<!-- Bottom Nav for Mobile -->
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 md:hidden px-4 pb-safe bg-surface/80 backdrop-blur-lg border-t border-outline-variant/20 shadow-[0_-10px_40px_rgba(121,85,86,0.08)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined" onclick="location.href='index.html'">home</span><span class="font-label-md text-[10px]">Início</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined" onclick="location.href='loja.html'">storefront</span><span class="font-label-md text-[10px]">Loja</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined" onclick="location.href='index.html#servicos'">spa</span><span class="font-label-md text-[10px]">Serviços</span>
+</div>
+<div class="flex flex-col items-center justify-center text-primary bg-primary-container/20 rounded-full px-4 py-1">
+<span class="material-symbols-outlined" onclick="location.href='checkout.html'">shopping_bag</span><span class="font-label-md text-[10px]">Carrinho</span>
+</div>
+</div>
+<script>
+        // Micro-interactions for payment selection
+        const btns = ['btn-card', 'btn-pix', 'btn-apple'];
+        const cardDetails = document.getElementById('card-details');
+
+        btns.forEach(id => {
+            const el = document.getElementById(id);
+            el.addEventListener('click', () => {
+                // Reset all
+                btns.forEach(btnId => {
+                    const btn = document.getElementById(btnId);
+                    btn.classList.remove('border-primary', 'bg-primary/5');
+                    btn.classList.add('border-outline-variant');
+                    btn.querySelector('span:first-child').classList.replace('text-primary', 'text-on-surface-variant');
+                });
+
+                // Set active
+                el.classList.add('border-primary', 'bg-primary/5');
+                el.classList.remove('border-outline-variant');
+                el.querySelector('span:first-child').classList.replace('text-on-surface-variant', 'text-primary');
+
+                // Toggle visibility of card details if card is selected
+                if (id === 'btn-card') {
+                    cardDetails.classList.remove('hidden');
+                } else {
+                    cardDetails.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+
+
+</body></html>
